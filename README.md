@@ -20,16 +20,19 @@
 | **📖 Interactive API Documentation** | Swagger / OpenAPI | [**Explore Swagger UI**](https://trailwise.onrender.com/swagger) |
 | **📱 Mobile Application (Android)** | Flutter Release Bundle | [**Download APK (Google Drive)**](https://drive.google.com/drive/folders/1O3mV2JGF5MCdc4SF8WNbP16otNSG9Tdn) |
 
-### 🔑 Demo Credentials
+### 🔑 Demo & Test Credentials
+
+Use these pre-configured example accounts to explore role-scoped capabilities across the web portals and mobile app:
 
 | Role | Email | Password | Primary Capabilities |
 | :--- | :--- | :--- | :--- |
-| **Administrator** | `admin@trailwise.local` | `ChangeMe123!` | System-wide RBAC, staff credentials, package catalogs |
-| **Operations Manager** | `ops@trailwise.local` | `ChangeMe123!` | AI proposal reviews, refunds, discounts, booking approvals |
-| **Fleet Coordinator** | `fleet@trailwise.local` | `ChangeMe123!` | Driver & vehicle schedule allocation, roster monitoring |
-| **Tour Guide** | `guide@trailwise.local` | `ChangeMe123!` | Availability calendar, assigned tour manifests |
-| **Driver** | `driver@trailwise.local` | `ChangeMe123!` | Real-time driving tasks, vehicle inspections, contacts |
-| **Traveler** | *Self-Register* | *Your choice* | Browse tour tiers, book trips, view agent quotes |
+| **System Administrator** | `admin@trailwise.local` | `ChangeMe123!` | System-wide RBAC, staff credentials, package catalogs |
+| **Administrator (Alternate)** | `admin@gmail.com` | `Admin123` | Master administration, user management, and catalog controls |
+| **Fleet Coordinator** | `fleet@trailwise.local` | `123456789` | Driver & vehicle schedule allocation, roster monitoring |
+| **Operations Manager** | `operation@gmail.com` | `123456789` | AI proposal reviews, refunds, discounts, booking approvals |
+| **Tour Guide** | `guide@gmail.com` | `123456789` | Availability calendar, assigned tour manifests |
+| **Driver** | `driver@gmail.com` | `123456789` | Real-time driving tasks, vehicle inspections, contacts |
+| **Traveler (Customer)** | `traveler@gmail.com` | `123456789` | Browse tour tiers, book trips, view agent quotes |
 
 ---
 
